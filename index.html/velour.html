@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Velour Chocolatier - An ultra-premium artisan chocolate brand.">
+    <title>Velour Chocolatier | Pure Indulgence</title>
+    <!-- Elegant Serif (Cormorant Garamond) & Clean Sans-Serif (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/velour.css">
+</head>
+
+<body>
+    <header class="header reveal-fade">
+        <div class="container header-container">
+            <a href="#" class="logo">Velour</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#story">Heritage</a></li>
+                    <li><a href="#pillars">Craft</a></li>
+                    <li><a href="#collection">Collection</a></li>
+                    <li>
+                        <button id="themeToggle" class="theme-toggle" aria-label="Toggle Light/Dark Mode">
+                            <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="5"></circle>
+                                <line x1="12" y1="1" x2="12" y2="3"></line>
+                                <line x1="12" y1="21" x2="12" y2="23"></line>
+                                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                                <line x1="1" y1="12" x2="3" y2="12"></line>
+                                <line x1="21" y1="12" x2="23" y2="12"></line>
+                                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                            </svg>
+                            <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 1: The Heroic Masterpiece (Dark Mode) -->
+        <section class="hero theme-dark panel" id="hero">
+            <div class="hero-sticky-wrapper">
+                <!-- Scroll-bound Image Sequence Canvas -->
+                <div class="hero-sequence-container">
+                    <canvas id="hero-sequence-canvas"></canvas>
+                </div>
+
+                <div class="container hero-content">
+                    <h1 class="headline reveal-up">Masterpiece <br> in <span class="italic-accent">Cacao</span></h1>
+                    <p class="tagline reveal-up" style="transition-delay: 0.2s;">The ultimate sensory indulgence.</p>
+                </div>
+
+                <!-- Minimalist Scrolling Indicator -->
+                <div class="scrolling-indicator reveal-fade" style="transition-delay: 0.6s;">
+                    <span>Scroll to Discover</span>
+                    <div class="indicator-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: The Editorial Story (Cream Mode) -->
+        <section class="editorial theme-cream panel" id="story">
+            <div class="container editorial-layout">
+                <div class="editorial-text reveal-up">
+                    <h2 class="section-title">The <span class="italic-accent">Original</span> Story</h2>
+                    <p class="body-copy">Our heritage is rooted in an unwavering dedication to the craft of fine
+                        chocolate. Every Velour creation is born from decades of artisanal expertise, honoring the raw,
+                        untamed essence of the cacao bean.</p>
+                    <p class="body-copy">We believe true luxury lies in absolute purity and meticulous attention to
+                        detail.</p>
+                </div>
+                <!-- Single High-Res Element Image Holder -->
+                <div class="editorial-media truffle-overlap reveal-up">
+                    <img src="images/velour/editorial_truffle.png" alt="Gold-dusted dark chocolate truffle"
+                        class="image-holder">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Feature Pillars (Dark Mode - Deep Brown) -->
+        <section class="pillars theme-brown panel" id="pillars">
+            <div class="container">
+                <h2 class="section-title reveal-up text-center">The <span class="italic-accent">Architecture</span> of
+                    Flavor</h2>
+                <div class="grid pillars-grid">
+                    <article class="pillar reveal-up">
+                        <span class="pillar-number">01</span>
+                        <h3 class="pillar-title">Handcrafted in Batches</h3>
+                        <p class="body-copy">Every Velour creation is born from a meticulous artisanal process. We
+                            employ small-batch roasting and precise temperature conching to perfectly capture the human
+                            touch in every single piece.</p>
+                    </article>
+                    <article class="pillar reveal-up" style="transition-delay: 0.1s;">
+                        <span class="pillar-number">02</span>
+                        <h3 class="pillar-title">Ethically Sourced Cacao</h3>
+                        <p class="body-copy">True luxury begins with sustainability. We partner directly with
+                            fair-trade, single-origin farmers, ensuring our journey from raw bean to finished bar
+                            respects both the earth and its cultivators.</p>
+                    </article>
+                    <article class="pillar reveal-up" style="transition-delay: 0.2s;">
+                        <span class="pillar-number">03</span>
+                        <h3 class="pillar-title">Pure Indulgence</h3>
+                        <p class="body-copy">A sensory experience designed to transcend the ordinary. Immersing you in a
+                            world of rich, velvety textures, complex flavor notes, and the ultimate luxury of tasting
+                            authentic cacao.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Product Showcase Grid (Cream Mode) -->
+        <section class="collection theme-cream panel" id="collection">
+            <div class="container">
+                <h2 class="section-title reveal-up text-center">The Collection</h2>
+                <div class="grid product-grid">
+                    <!-- Product Card 1 -->
+                    <article class="product-card reveal-up">
+                        <div class="product-image-container">
+                            <img src="images/velour/midnight_reserve.png" alt="Midnight Reserve"
+                                class="product-placeholder">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Midnight Reserve</h3>
+                            <p class="product-price">$85.00</p>
+                        </div>
+                    </article>
+
+                    <!-- Product Card 2 -->
+                    <article class="product-card reveal-up" style="transition-delay: 0.1s;">
+                        <div class="product-image-container">
+                            <img src="images/velour/golden_truffle.png" alt="Golden Truffle Collection"
+                                class="product-placeholder">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Golden Truffle Collection</h3>
+                            <p class="product-price">$120.00</p>
+                        </div>
+                    </article>
+
+                    <!-- Product Card 3 -->
+                    <article class="product-card reveal-up" style="transition-delay: 0.2s;">
+                        <div class="product-image-container">
+                            <img src="images/velour/cacao_noir.png" alt="Cacao Noir" class="product-placeholder">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Cacao Noir</h3>
+                            <p class="product-price">$65.00</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Section 5: Call to Action & Footer (Dark Mode) -->
+    <footer class="footer theme-dark panel" id="footer">
+        <section class="cta-section panel theme-dark" id="cta">
+            <div class="container">
+                <h2 class="cta-heading reveal-up">Experience <span class="italic-accent">Velour</span></h2>
+                <p class="cta-subtext reveal-up" style="transition-delay: 0.1s;">Elevate your senses. Join our exclusive
+                    inner circle.</p>
+                <form class="signup-form">
+                    <input type="email" placeholder="Your minimalist email address" class="email-input" required>
+                    <button type="submit" class="submit-btn">→</button>
+                </form>
+            </div>
+        </section>
+
+        <div class="container footer-layout">
+            <div class="footer-bottom reveal-fade">
+                <div class="footer-nav">
+                    <a href="#">Boutqiue</a>
+                    <a href="#">Journal</a>
+                    <a href="#">Contact</a>
+                </div>
+
+                <div class="signature">
+                    <p>&copy; 2026 Velour Chocolatier. All rights reserved.</p>
+                </div>
+
+                <div class="social-icons">
+                    <a href="#">Ig</a>
+                    <a href="#">X</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP for Cinematic "Chocolate Blast" Transition -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="js/velour.js"></script>
+</body>
+
+</html>
